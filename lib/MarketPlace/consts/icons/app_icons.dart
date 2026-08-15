@@ -1,0 +1,29 @@
+class AppIcons {
+  static final String bag = 'assets/lotties/bags.json';
+  static final String loading = 'assets/lotties/loading.json';
+  static final String vega = 'assets/images/vega.png';
+  static final String vega2 = 'assets/images/vega2.jpg';
+  static final String vega3 = 'assets/images/vega3.jpg';
+  static final String logo = 'assets/images/logo.png';
+  static final String google = 'assets/images/google.png';
+  static final String facebook = 'assets/images/facebook.png';
+  static final String opa = 'assets/images/opa.jpg';
+  static final String fruits = 'assets/images/fruits.png';
+  static final String vegetables = 'assets/images/vegetable.png';
+  static final String diary = 'assets/images/diary.png';
+  static final String meat = 'assets/images/meat.png';
+  static final String strawberry = 'assets/images/straw.jpg';
+  static final String vegetable = 'assets/images/vegetables.jpg';
+  static final String sut = 'assets/images/sut.jpg';
+  static final String plus = 'assets/icons/button.svg';
+  static final String avacado = 'assets/images/avocado.jpg';
+  static final String banan = 'assets/images/banana.jpg';
+  static final String milk = 'assets/images/milk.jpg';
+  static final String smarodina = 'assets/images/blueberry.jpg';
+  static final String person = 'assets/images/person.png';
+  static final String notification = 'assets/images/notification.png';
+  static final String payment = 'assets/images/payment.png';
+  static final String security = 'assets/images/security.png';
+  static final String support = 'assets/images/support.png';
+  static final String exit = 'assets/images/exit.png';
+}
